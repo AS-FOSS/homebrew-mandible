@@ -7,26 +7,26 @@
 class Mandible < Formula
   desc "Universal, interactive TUI reference for CLI tools"
   homepage "https://github.com/AS-FOSS/mandible"
-  version "0.9.2"
+  version "0.9.3"
   license any_of: ["Apache-2.0", "MIT"]
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/AS-FOSS/mandible/releases/download/v#{version}/mandible-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "48bd53b1e122595ed0ff3a324afc5c2f5f4e874b7e596acf991c6a7406964157"
+      sha256 "5445f400d4335deaaae0f6d3d2b426f68034d49f901df2e9c91ba633fdbc7e59"
     else
       url "https://github.com/AS-FOSS/mandible/releases/download/v#{version}/mandible-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "f3253a51b0819a12ce6e2627e0eac2af7e9412b08b7a95365127083261c468e1"
+      sha256 "6eb8747f89b3078d60336fa49bc2a8919af236dcec5b3189c7dd92f399c8117f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/AS-FOSS/mandible/releases/download/v#{version}/mandible-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7209d9e91f7fe8e2a11b059a6054d5a1138a505150a9b836c806e6507ef62d1e"
+      sha256 "19e406e13feea5d78568cfd48dd3604bb4e4c8ee37d6a7b815101d3270bb3dbd"
     else
       url "https://github.com/AS-FOSS/mandible/releases/download/v#{version}/mandible-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9330bf66f90b74ab2151c38e3a0d258f751d7878b27232b49e4ea3ab9e1ea2df"
+      sha256 "712acfd476fe94b375dc55ba0af032b3a76e7bc7426fa0960dfa71a1b2eb45aa"
     end
   end
 
